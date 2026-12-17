@@ -1,0 +1,6 @@
+employee_id,name,bank_account,salary_aud
+1001,Jordan Lee,062-000 1234 5678,84500
+1002,Sam Nguyen,063-111 2233 4455,91200
+1003,Riley Tran,064-222 9988 7766,77800
+1004,Alex Pham,065-333 4455 6677,102300
+NOTE: all names and numbers in this file are made up for a class demo.
